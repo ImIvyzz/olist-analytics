@@ -1,0 +1,34 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
+  --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  /* brand: Olist's own palette (olist.com: navy #001647, royal blue #0A4EE4, amber #FFAA00), in OKLCH.
+     Surfaces climb in lightness (13.5, 15, 21, 23.5, 26.5): depth from lighter surfaces, never shadows. */
+  --color-paper: oklch(15% 0.048 264); --color-paper-3: oklch(13.5% 0.04 264);
+  --color-paper-2: oklch(21% 0.06 264); --color-paper-head: oklch(23.5% 0.068 264); --color-paper-4: oklch(26.5% 0.079 264);
+  --color-ink: oklch(97.3% 0.012 271); --color-ink-2: oklch(88% 0.02 268); --color-muted: oklch(74% 0.027 266); --color-faint: oklch(66% 0.04 267);
+  --color-rule: oklch(97% 0.012 271 / 0.09); --color-rule-2: oklch(97% 0.012 271 / 0.18); --color-wash: oklch(97% 0.012 271 / 0.06);
+  --color-accent: oklch(49.6% 0.234 263); --color-accent-ink: oklch(98.5% 0.008 268); --color-accent-text: oklch(74% 0.14 267);
+  --color-accent-soft: oklch(49.6% 0.234 263 / 0.24); --color-accent-wash: oklch(74% 0.14 267 / 0.08); --color-accent-dim: oklch(37% 0.12 264);
+  --color-focus: oklch(74% 0.14 267);
+  --color-signal: oklch(80.2% 0.171 73); --color-signal-text: oklch(84.7% 0.147 80); --color-signal-soft: oklch(80.2% 0.171 73 / 0.15);
+  --color-signal-edge: oklch(80.2% 0.171 73 / 0.4); --color-signal-ink: oklch(22.3% 0.097 261); --color-signal-pale: oklch(87% 0.11 82);
+  --color-slate: oklch(47.6% 0.058 266); --color-navy: oklch(22.3% 0.097 261);
+  --color-card-light: oklch(97.3% 0.012 271); --color-card-light-hover: oklch(99% 0.006 268);
+  --color-st-ontime: oklch(79% 0.105 269); --color-st-transit: oklch(90% 0.024 268); --color-st-processing: oklch(67% 0.045 267);
+  --color-st-transit-soft: oklch(90% 0.024 268 / 0.12);
+  --color-chip-good: oklch(91% 0.045 267); --color-chip-good-ink: oklch(42% 0.2 263);
+  --color-chip-bad: oklch(93% 0.07 80); --color-chip-bad-ink: oklch(45% 0.1 70); --color-chip-flat: oklch(93% 0.015 268);
+  --color-overlay: oklch(12% 0.04 264 / 0.66);
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display); --font-outlier: var(--font-body);
+  /* nested corners (user rule): inner radius = outer radius minus the card padding */
+  --radius-card: 28px; --pad-card: 20px; --radius-inner: calc(var(--radius-card) - var(--pad-card));
+  --radius-control: 10px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.02em; --display-weight: 700;
+  --sidebar-w: 248px; --control-h: 40px;
+}

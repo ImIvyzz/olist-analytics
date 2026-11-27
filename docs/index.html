@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ops Cockpit, an Olist case study</title>
+<meta name="description" content="Operations cockpit built on 100k real orders from Olist's public dataset: an executive view, an interactive order list, a delivery promise engine and a late-risk model.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="sidebar" aria-label="Sections">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div><p class="brand-name">Ops Cockpit</p><p class="brand-sub">Olist public dataset</p></div>
+    </div>
+    <nav>
+      <p class="nav-group">For managers</p>
+      <a href="#brief" data-page="brief"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Month at a glance</a>
+      <a href="#orders" data-page="orders"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>Orders</a>
+      <p class="nav-group">For analysts</p>
+      <a href="#overview" data-page="overview"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 17v-5M13 17V8M18 17v-8"/></svg>Monthly KPIs</a>
+      <a href="#delivery" data-page="delivery"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>Delivery promise</a>
+      <a href="#risk" data-page="risk"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20ZM12 10v4M12 17h.01"/></svg>Delay prediction</a>
+      <a href="#customers" data-page="customers"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3.5 2.6 3.5 6"/></svg>Customers</a>
+      <a href="#sellers" data-page="sellers"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10M3 7l1.5-4h15L21 7a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0M10 20v-5h4v5"/></svg>Seller funnel</a>
+      <a href="#reviews" data-page="reviews"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9Z"/></svg>Reviews</a>
+      <a href="#forecast" data-page="forecast"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></svg>Forecast</a>
+      <a href="#quality" data-page="quality"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16 9.8"/></svg>Data quality</a>
+    </nav>
+    <div class="sidebar-foot">
+      <p class="foot-card">Independent case study by <a href="https://imivyzz.github.io">Ivan Ignacio Velazquez</a>. Not affiliated with Olist.</p>
+      <p><a href="https://github.com/ImIvyzz/olist-analytics">Code and method</a></p>
+    </div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="topbar">
+      <div>
+        <h1 id="page-title">Executive view</h1>
+        <p id="page-sub" class="muted"></p>
+      </div>
+      <div class="controls" id="controls"></div>
+    </header>
+    <div id="status" role="status" aria-live="polite"></div>
+    <div id="view"></div>
+    <footer class="foot muted">
+      Data: Olist Brazilian E-Commerce and Marketing Funnel datasets (real, anonymised; Kaggle, CC BY-NC-SA 4.0).
+      Orders from January 2017 to August 2018. Money in Brazilian reais (R$).
+    </footer>
+  </main>
+</div>
+<div id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden></div>
+</body>
+</html>
